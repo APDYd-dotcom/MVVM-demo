@@ -1,16 +1,16 @@
-package bi.vovota.mvvm.di
+package bi.vovota.mvvm.backend.di
 
 import android.content.Context
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.preferencesDataStoreFile
-import bi.vovota.mvvm.data.repo.AuthRepo
-import bi.vovota.mvvm.data.repo.AuthRepositoryImpl
-import bi.vovota.mvvm.data.TokenManager
-import bi.vovota.mvvm.data.remote.ApiService
-import bi.vovota.mvvm.data.repo.ProfileRepo
-import bi.vovota.mvvm.data.repo.ProfileRepoImpl
+import bi.vovota.mvvm.backend.model.data.TokenManager
+import bi.vovota.mvvm.backend.model.remote.ApiService
+import bi.vovota.mvvm.backend.model.repo.AuthRepo
+import bi.vovota.mvvm.backend.model.repo.AuthRepositoryImpl
+import bi.vovota.mvvm.backend.model.repo.ProfileRepo
+import bi.vovota.mvvm.backend.model.repo.ProfileRepoImpl
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn

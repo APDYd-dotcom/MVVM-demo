@@ -1,11 +1,11 @@
-package bi.vovota.mvvm.ui.screens.home
+package bi.vovota.mvvm.backend.viewModel
 
 import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import bi.vovota.mvvm.data.remote.dto.ProfileResponse
-import bi.vovota.mvvm.data.repo.ProfileRepo
-import bi.vovota.mvvm.ui.UiState
+import bi.vovota.mvvm.backend.UiState
+import bi.vovota.mvvm.backend.data.remote.dto.ProfileResponse
+import bi.vovota.mvvm.backend.data.repo.ProfileRepo
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

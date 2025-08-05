@@ -1,4 +1,4 @@
-package bi.vovota.mvvm.domain.model
+package bi.vovota.mvvm.backend.model
 
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable

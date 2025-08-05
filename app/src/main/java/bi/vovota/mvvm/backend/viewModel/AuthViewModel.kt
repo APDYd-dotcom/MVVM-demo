@@ -1,14 +1,14 @@
-package bi.vovota.mvvm.ui.screens.auth
+package bi.vovota.mvvm.backend.viewModel
 
 import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import bi.vovota.mvvm.data.remote.dto.AuthLogin
-import bi.vovota.mvvm.data.remote.dto.AuthRegister
-import bi.vovota.mvvm.data.remote.dto.AuthResponse
-import bi.vovota.mvvm.data.repo.AuthRepo
-import bi.vovota.mvvm.data.TokenManager
-import bi.vovota.mvvm.ui.UiState
+import bi.vovota.mvvm.backend.UiState
+import bi.vovota.mvvm.backend.model.data.TokenManager
+import bi.vovota.mvvm.backend.model.remote.dto.AuthLogin
+import bi.vovota.mvvm.backend.model.remote.dto.AuthRegister
+import bi.vovota.mvvm.backend.model.remote.dto.AuthResponse
+import bi.vovota.mvvm.backend.model.repo.AuthRepo
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -19,8 +19,8 @@ import javax.inject.Inject
 
 @HiltViewModel
 class AuthViewModel @Inject constructor(
-    private val repository: AuthRepo,
-    private val tokenManager: TokenManager
+  private val repository: AuthRepo,
+  private val tokenManager: TokenManager
 ) : ViewModel() {
     private val _registerUiState = MutableStateFlow<UiState<Unit>>(UiState.Idle)
     val registerUiState: StateFlow<UiState<Unit>> = _registerUiState
@@ -48,7 +48,7 @@ class AuthViewModel @Inject constructor(
 
     val accessToken = tokenManager.accessToken.stateIn(
         viewModelScope,
-        SharingStarted.Lazily,
+        SharingStarted.Companion.Lazily,
         null
     )
 

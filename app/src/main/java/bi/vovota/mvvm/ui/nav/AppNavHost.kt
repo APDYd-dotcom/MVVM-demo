@@ -15,11 +15,11 @@ import androidx.compose.ui.unit.dp
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
-import bi.vovota.mvvm.ui.screens.auth.AuthViewModel
-import bi.vovota.mvvm.ui.screens.auth.LoginScreen
-import bi.vovota.mvvm.ui.screens.auth.RegisterScreen
+import bi.vovota.mvvm.backend.auth.AuthViewModel
+import bi.vovota.mvvm.ui.screens.home.LoginScreen
+import bi.vovota.mvvm.ui.screens.home.RegisterScreen
 import bi.vovota.mvvm.ui.screens.home.HomeScreen
-import bi.vovota.mvvm.ui.screens.home.ProfileViewModel
+import bi.vovota.mvvm.backend.viewModel.ProfileViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

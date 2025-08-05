@@ -1,4 +1,4 @@
-package bi.vovota.mvvm.data.remote.dto
+package bi.vovota.mvvm.backend.data.remote.dto
 
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable

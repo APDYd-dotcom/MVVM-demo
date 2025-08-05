@@ -1,9 +1,9 @@
-package bi.vovota.mvvm.data.repo
+package bi.vovota.mvvm.backend.data.repo
 
-import bi.vovota.mvvm.data.remote.ApiService
-import bi.vovota.mvvm.data.remote.dto.AuthLogin
-import bi.vovota.mvvm.data.remote.dto.AuthRegister
-import bi.vovota.mvvm.data.remote.dto.AuthResponse
+import bi.vovota.mvvm.backend.data.remote.ApiService
+import bi.vovota.mvvm.backend.data.remote.dto.AuthLogin
+import bi.vovota.mvvm.backend.data.remote.dto.AuthRegister
+import bi.vovota.mvvm.backend.data.remote.dto.AuthResponse
 
 class AuthRepositoryImpl( private val api: ApiService) : AuthRepo {
 

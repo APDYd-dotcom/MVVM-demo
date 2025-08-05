@@ -1,16 +1,16 @@
-package bi.vovota.mvvm.data.remote
+package bi.vovota.mvvm.backend.data.remote
 
-import bi.vovota.mvvm.data.remote.dto.AuthLogin
-import bi.vovota.mvvm.data.remote.dto.AuthRegister
-import bi.vovota.mvvm.data.remote.dto.AuthResponse
-import bi.vovota.mvvm.data.remote.dto.ProfileResponse
+import bi.vovota.mvvm.backend.data.remote.dto.AuthLogin
+import bi.vovota.mvvm.backend.data.remote.dto.AuthRegister
+import bi.vovota.mvvm.backend.data.remote.dto.AuthResponse
+import bi.vovota.mvvm.backend.data.remote.dto.ProfileResponse
 import io.ktor.client.*
 import io.ktor.client.call.*
 import io.ktor.client.request.*
 import io.ktor.http.*
 
 class ApiService(private val client: HttpClient) {
-    val baseUrl = "https://example.com/api"
+    val baseUrl = "https://air.vovota.bi/api"
 
     suspend fun register(request: AuthRegister) {
         client.post("$baseUrl/user/") {
