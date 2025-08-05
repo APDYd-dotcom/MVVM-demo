@@ -1,6 +1,6 @@
-package bi.vovota.mvvm.backend.data.repo
+package bi.vovota.mvvm.backend.model.repo
 
-import bi.vovota.mvvm.backend.data.remote.dto.ProfileResponse
+import bi.vovota.mvvm.backend.model.remote.dto.ProfileResponse
 
 interface ProfileRepo {
     suspend fun getProfile(token: String): Result<ProfileResponse>

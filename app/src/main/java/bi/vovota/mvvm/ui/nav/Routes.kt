@@ -1,4 +1,4 @@
-package bi.vovota.mvvm.nav
+package bi.vovota.mvvm.ui.nav
 
 object Routes {
     const val LOGIN = "login"

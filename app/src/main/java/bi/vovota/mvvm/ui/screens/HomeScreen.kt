@@ -1,4 +1,4 @@
-package bi.vovota.mvvm.ui.screens.home
+package bi.vovota.mvvm.ui.screens
 
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Text
@@ -7,9 +7,9 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import bi.vovota.mvvm.backend.viewModel.ProfileViewModel
-import bi.vovota.mvvm.backend.model.Profile
+import bi.vovota.mvvm.backend.model.data.Profile
 import bi.vovota.mvvm.backend.UiState
-import bi.vovota.mvvm.backend.auth.AuthViewModel
+import bi.vovota.mvvm.backend.viewModel.AuthViewModel
 
 @Composable
 fun HomeScreen(

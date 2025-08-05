@@ -1,4 +1,4 @@
-package bi.vovota.mvvm.ui
+package bi.vovota.mvvm.backend
 
 sealed class UiState<out T> {
     object Idle: UiState<Nothing>()

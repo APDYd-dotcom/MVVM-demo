@@ -1,4 +1,4 @@
-package bi.vovota.mvvm.backend.data
+package bi.vovota.mvvm.backend.model.data
 
 import android.content.Context
 import androidx.datastore.core.DataStore

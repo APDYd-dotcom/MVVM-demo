@@ -1,9 +1,9 @@
-package bi.vovota.mvvm.backend.data.remote
+package bi.vovota.mvvm.backend.model.remote
 
-import bi.vovota.mvvm.backend.data.remote.dto.AuthLogin
-import bi.vovota.mvvm.backend.data.remote.dto.AuthRegister
-import bi.vovota.mvvm.backend.data.remote.dto.AuthResponse
-import bi.vovota.mvvm.backend.data.remote.dto.ProfileResponse
+import bi.vovota.mvvm.backend.model.remote.dto.AuthLogin
+import bi.vovota.mvvm.backend.model.remote.dto.AuthRegister
+import bi.vovota.mvvm.backend.model.remote.dto.AuthResponse
+import bi.vovota.mvvm.backend.model.remote.dto.ProfileResponse
 import io.ktor.client.*
 import io.ktor.client.call.*
 import io.ktor.client.request.*

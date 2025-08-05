@@ -6,9 +6,9 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.compose.rememberNavController
-import bi.vovota.mvvm.nav.AppNavHost
-import bi.vovota.mvvm.ui.screens.auth.AuthViewModel
-import bi.vovota.mvvm.ui.screens.home.ProfileViewModel
+import bi.vovota.mvvm.ui.nav.AppNavHost
+import bi.vovota.mvvm.backend.viewModel.AuthViewModel
+import bi.vovota.mvvm.backend.viewModel.ProfileViewModel
 import bi.vovota.mvvm.ui.theme.MvvmTheme
 import dagger.hilt.android.AndroidEntryPoint
 

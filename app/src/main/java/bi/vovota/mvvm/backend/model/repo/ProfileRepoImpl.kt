@@ -1,7 +1,7 @@
-package bi.vovota.mvvm.backend.data.repo
+package bi.vovota.mvvm.backend.model.repo
 
-import bi.vovota.mvvm.backend.data.remote.ApiService
-import bi.vovota.mvvm.backend.data.remote.dto.ProfileResponse
+import bi.vovota.mvvm.backend.model.remote.ApiService
+import bi.vovota.mvvm.backend.model.remote.dto.ProfileResponse
 
 class ProfileRepoImpl( private val api: ApiService): ProfileRepo {
     override suspend fun getProfile(token: String): Result<ProfileResponse> {

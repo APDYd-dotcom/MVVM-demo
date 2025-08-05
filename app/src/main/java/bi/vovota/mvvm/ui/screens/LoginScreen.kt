@@ -1,4 +1,4 @@
-package bi.vovota.mvvm.ui.screens.home
+package bi.vovota.mvvm.ui.screens
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -23,8 +23,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import bi.vovota.mvvm.backend.UiState
-import bi.vovota.mvvm.backend.auth.AuthViewModel
-import bi.vovota.mvvm.backend.data.remote.dto.AuthLogin
+import bi.vovota.mvvm.backend.viewModel.AuthViewModel
+import bi.vovota.mvvm.backend.model.remote.dto.AuthLogin
 
 @Composable
 fun LoginScreen(
